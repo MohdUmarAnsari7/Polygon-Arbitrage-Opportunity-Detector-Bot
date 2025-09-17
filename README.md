@@ -52,7 +52,3 @@ The bot will continuously monitor prices and log profitable arbitrage opportunit
 - Rust 1.70+
 - Internet connection for Polygon RPC access
 - ~50MB disk space for SQLite database
-
-## Disclaimer
-
-This bot is for educational purposes. Cryptocurrency trading involves risk. The authors are not responsible for any financial losses.
