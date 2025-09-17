@@ -1,0 +1,11 @@
+/target/
+Cargo.lock
+*.log
+*.db
+*.db-journal
+*.sqlite
+*.sqlite3
+.env
+.DS_Store
+Thumbs.db
+*.exe
